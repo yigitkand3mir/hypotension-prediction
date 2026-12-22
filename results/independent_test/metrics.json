@@ -1,0 +1,55 @@
+{
+  "n": 48677,
+  "positives": 800,
+  "prevalence": 0.01643486656942704,
+  "auprc": 0.5011111147388011,
+  "auroc": 0.9841255195605405,
+  "brier_score": 0.010175662813824744,
+  "brier_skill_score": 0.37050338361817503,
+  "test_type": "Independent-subject same-source VitalDB surgical generalization test",
+  "cohort": "abdominal",
+  "patients": 72,
+  "procedures": 72,
+  "feature_count": 29,
+  "model_trained_here": false,
+  "test_used_for_selection": false,
+  "model_frozen_before_dataset_build": true,
+  "classification_threshold": 0.5,
+  "confusion_matrix_at_0_5": [
+    [
+      47783,
+      94
+    ],
+    [
+      648,
+      152
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9866201399929797,
+      "recall": 0.9980366355452513,
+      "f1-score": 0.9922955517714,
+      "support": 47877.0
+    },
+    "1": {
+      "precision": 0.6178861788617886,
+      "recall": 0.19,
+      "f1-score": 0.29063097514340347,
+      "support": 800.0
+    },
+    "accuracy": 0.9847566612568565,
+    "macro avg": {
+      "precision": 0.8022531594273842,
+      "recall": 0.5940183177726257,
+      "f1-score": 0.6414632634574018,
+      "support": 48677.0
+    },
+    "weighted avg": {
+      "precision": 0.9805600465421723,
+      "recall": 0.9847566612568565,
+      "f1-score": 0.9807637880780254,
+      "support": 48677.0
+    }
+  }
+}
